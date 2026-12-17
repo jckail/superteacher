@@ -8,7 +8,7 @@ COPY web/ ./
 RUN npm run build
 
 # --- runtime ---
-FROM python:3.12.15-slim-bookworm@sha256:54c85f3c47607a77f32adec749d3c81d1348bf25833671f512b26a9b6d778cb3
+FROM python:3.15.3-slim-bookworm@sha256:703fe652e2a2e47adbeaad9e7513221004a80f013c7c2e01a5ddccf2854c43cc
 ARG VERSION=dev
 ARG GIT_COMMIT=development
 ENV VERSION=$VERSION GIT_COMMIT=$GIT_COMMIT
